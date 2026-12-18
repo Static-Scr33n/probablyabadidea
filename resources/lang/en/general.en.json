@@ -18,20 +18,20 @@
             "many": "%{count} lives"
         },
         "leader": {
-            "one": "leader",
-            "many": "leaders"
+            "one": "shaigorll",
+            "many": "shaigorll"
         },
         "deputy": {
-            "one": "deputy",
-            "many": "deputies"
+            "one": "arrlgorrl",
+            "many": "arrlgorrl"
         },
         "warrior": {
-            "one": "warrior",
-            "many": "warriors"
+            "one": "kachgorrl",
+            "many": "kachgorrl"
         },
         "medicine cat": {
-            "one": "medicine cat",
-            "many": "medicine cats"
+            "one": "shomgorrl",
+            "many": "shomgorrl"
         },
         "mediator": {
             "one": "mediator",
@@ -62,8 +62,8 @@
             "many": "newborns"
         },
         "kitten": {
-            "one": "kitten",
-            "many": "kittens"
+            "one": "mew",
+            "many": "mew"
         },
         "kitten_profile": "young",
         "adolescent": "adolescent",
@@ -80,12 +80,12 @@
             "many": "elders"
         },
         "loner": {
-            "one": "loner",
-            "many": "loners"
+            "one": "rarriu",
+            "many": "rarriu"
         },
         "rogue": {
-            "one": "rogue",
-            "many": "rogues"
+            "one": "mwrriu",
+            "many": "mwrriu"
         },
         "kittypet": {
             "one": "kittypet",
@@ -109,14 +109,14 @@
             "many": "mates"
         },
         "are_mates": "mates",
-        "ex_mate": "ex-mate",
-        "she-cat": "she-cat",
-        "tom": "tom",
+        "ex_mate": "babibab",
+        "she-cat": "yaow",
+        "tom": "ssuf",
         "cat": "cat",
-        "female": "female",
-        "male": "male",
-        "trans female": "trans female",
-        "trans male": "trans male",
+        "female": "yaow",
+        "male": "ssuf",
+        "trans female": "trans yaow",
+        "trans male": "trans ssuf",
         "nonbinary": "nonbinary",
         "is": "is",
         "are": "are",
@@ -124,14 +124,14 @@
         "cant_work": "This cat isn't able to work",
         "cant_work_condition": "Can't work with this condition",
         "exp_label": "exp: %{exp}",
-        "newleaf": "newleaf",
-        "Newleaf": "Newleaf",
-        "greenleaf": "greenleaf",
-        "Greenleaf": "Greenleaf",
-        "leaf-fall": "leaf-fall",
-        "Leaf-fall": "Leaf-fall",
-        "leaf-bare": "leaf-bare",
-        "Leaf-bare": "Leaf-bare",
+        "newleaf": "mwaruss",
+        "Newleaf": "mwaruss",
+        "greenleaf": "russdmu",
+        "Greenleaf": "russdmu",
+        "leaf-fall": "russfewl",
+        "Leaf-fall": "russfewl",
+        "leaf-bare": "mwiruss",
+        "Leaf-bare": "mwiruss",
         "relation_BLOOD": "",
         "relation_ADOPTIVE": "adoptive",
         "relation_HALF_BLOOD": "half sibling",
@@ -139,9 +139,9 @@
         "relation_RELATED": "blood related",
         "related_label": "related: %{relation}",
         "related_text": "related",
-        "niece": "niece",
-        "nephew": "nephew",
-        "siblings_child": "sibling's child",
+        "niece": "rabnif",
+        "nephew": "rabnif",
+        "siblings_child": "rabnif",
         "aunt": "aunt",
         "uncle": "uncle",
         "parents_sibling": "parent's sibling",
@@ -151,20 +151,20 @@
         "granddaughter": "grandchild",
         "grandson": "grandchild",
         "grandchild": "grandchild",
-        "mother": "parent",
-        "father": "parent",
-        "parent": "parent",
-        "daughter": "child",
-        "son": "child",
-        "child": "child",
-        "sister": "sibling",
-        "brother": "sibling",
-        "sibling": "sibling",
-        "sibling_littermate": "%{relation} (littermate)",
-        "cousin_male": "cousin",
-        "cousin_female": "cousin",
-        "cousin_nb": "cousin",
-        "clan": "%{name}Clan",
+        "mother": "mi",
+        "father": "ba",
+        "parent": "ba",
+        "daughter": "ni'au",
+        "son": "ni'au",
+        "child": "ni'au",
+        "sister": "firra",
+        "brother": "firra",
+        "sibling": "firra",
+        "sibling_littermate": "%{relation} (wifeerr)",
+        "cousin_male": "rabir",
+        "cousin_female": "rabir",
+        "cousin_nb": "rabir",
+        "clan": "%{name}-ulnyams",
         "starclan": "StarClan",
         "dark_forest": "Dark Forest",
         "the_dark_forest": "The Dark Forest",
@@ -174,15 +174,15 @@
         "empty": "empty",
         "none": "none",
         "name_search": "name search",
-        "has_a_mate": "has a mate",
-        "cats_mate": "%{name}'s mate",
-        "mate_none": "mate: none",
+        "has_a_mate": "irre urrwrah",
+        "cats_mate": "%{name}-en-irre",
+        "mate_none": "irre: none",
         "mate_living": "(living)",
-        "mate_dead": "(dead)",
+        "mate_dead": "(kep)",
         "mate_away": "(away)",
         "mate_label": {
-            "one": "mate: %{mates}",
-            "many": "mates: %{mates}"
+            "one": "irre: %{mates}",
+            "many": "irre: %{mates}"
         },
         "mate_extra": {
             "one": "1 other",
@@ -208,7 +208,7 @@
             "one": "1 other",
             "many": "%{count} others"
         },
-        "dead_label": "%{name} (dead)",
+        "dead_label": "%{name} (kep)",
         "mark_favorite": "Mark as favorite",
         "remove_favorite": "Remove favorite",
         "has_permanent_condition": "has a permanent condition",
