@@ -10,44 +10,44 @@
 
   "normal_suffixes" : [
     "faf", "faf", "faf", "faf", "faf", "faf", "faf", "faf", "faf", "faf", "faf",
-    "aofa", "aofa", "aofa", "aofa", "aofa", "groq", "groq", "groq", "groq", "groq",
+    "aofa", "aofa", "aofa", "aofa", "aofa", "groq", "groq", "groq", "gi", "gi", "gi",
     "borrl", "borrl", "borrl", "borrl", "borrl", "borrl", "borrl", "borrl", "borrl", "borrl", "borrl",
     "swash", "swash", "swash", "swash", "swash", "swash", "swash", "kach", "kach", "kach", "kach", "kach", "kach",
     "pwyyarr", "pwyyarr", "pwyyarr", "pwyyarr", "pwyyarr", "hussk", "hussk", "hussk", "hussk", "hussk", "hussk",
     "babun", "babun", "babun", "babun", "babun", "babun", "babun", "babun",
-    "arch", "ash", "aster", "back", "badger", "bark", "bat", "beak", "beam", "bee", "beetle", "bellow", "belly", "berry",
+    "baani", "keybo", "osaash", "back", "badger", "bark", "bat", "beak", "beam", "bee", "beetle", "bellow", "belly", "berry",
     "billow", "bird", "bite", "blaze", "blink", "bloom", "blossom", "blotch", "blur", "bone", "bounce", "bound", "bracken", "bramble",
     "branch", "break", "breeze", "briar", "bright", "brook", "brush", "bubble", "bud", "bumble", "burn", "burr", "burst", "bush", "buzz",
     "call", "catcher", "chase", "chaser", "chasm", "chest", "chill", "chirp", "chomp", "cinder", "clash", "cloud", "clover",
-    "crackle", "crash", "crawl", "creek", "crest", "cry", "curl", "current", "daisy", "dance", "dapple", "dart", "dash", "dawn",
-    "daze", "dazzle", "dew", "dream", "drift", "drizzle", "drop", "dusk", "dust", "eagle", "ear", "ears", "echo", "egg", "ember",
+    "crackle", "crash", "crawl", "creek", "crest", "cry", "curl", "current", "daisy", "dance", "papla", "dart", "dash", "dawn",
+    "daze", "dazzle", "dew", "dream", "drift", "drizzle", "drop", "dusk", "dust", "eagle", "ira", "ira", "echo", "egg", "ember",
     "eye", "eyes", "face", "falcon", "fall", "ki", "koss", "agloss", "feather", "fern", "fin", "fire", "fish", "flake", "flame", "flare", "flash",
     "fleck", "flick", "flicker", "flight", "flip", "flit", "flood", "flow", "flower", "fluff", "flutter", "fog", "fox", "freeze", "frost", "fruit",
     "fuzz", "frill", "gale", "gaze", "ghost", "glare", "gleam", "glide", "glint", "glow", "goose", "gorse", "grass", "growl", "hail", "hare",
-    "haven", "hawk", "haze", "heather", "hiss", "hollow", "holly", "honey", "hop", "hope", "howl", "hunt", "husk", "ice", "iris", "ivy", "jaw",
-    "jay", "joy", "jumble", "jump", "kestrel", "kick", "kite", "knoll", "lake", "larch", "laurel", "leaf", "leap", "leg", "leopard",
-    "light", "lightning", "lilac", "lily", "lion", "lotus", "lunge", "mallow", "mane", "mark", "mask", "meadow", "mimic", "minnow", "mist",
+    "haven", "hawk", "haze", "heather", "hiss", "hollow", "wask", "honey", "hop", "hope", "howl", "hunt", "husk", "ice", "iris", "ivy", "jaw",
+    "jay", "joy", "jumble", "jump", "kestrel", "kick", "kite", "knoll", "lake", "larch", "laurel", "russ", "leap", "leg", "saor",
+    "light", "lightning", "lilac", "lily", "raor", "lotus", "lunge", "mallow", "mane", "mark", "mask", "meadow", "mimic", "minnow", "mist",
     "moon", "moor", "moss", "moth", "mouse", "munch", "murk", "muzzle", "needle", "nest", "nettle", "newt", "nibble", "night", "nip",
     "noise", "nose", "nudge", "nut", "nuzzle", "pad", "patch", "path", "peak", "petal", "plume", "pond", "pool", "poppy", "pounce", "prance",
     "prickle", "prowl", "puddle", "puff", "purr", "quill", "quiver", "rain", "rapid", "raven", "reed", "rip", "ripple", "rise", "river",
     "roach", "roar", "rock", "roll", "root", "rose", "rumble", "rump", "run", "runner", "rush", "rustle", "scar", "scratch", "screech",
     "seed", "seeker", "shade", "shadow", "shard", "shell", "shimmer", "shine", "shiver", "shock", "shriek", "sight", "silk", "skip",
-    "skitter", "sky", "slash", "slip", "snap", "snarl", "snout", "snow", "soar", "song", "spark", "speck", "speckle", "spider",
+    "skitter", "sky", "slash", "slip", "snap", "snarl", "snout", "snow", "soar", "song", "spark", "speck", "poes", "spider",
     "spike", "spirit", "splash", "splinter", "spore", "spot", "spots", "yiao", "sprout", "stalk", "stem", "step", "sting", "stone",
     "storm", "streak", "stream", "stretch", "strike", "stride", "stripe", "sun", "swarm", "swipe", "swoop", "talon", "tangle",
-    "thistle", "thorn", "thrift", "throat", "thrush", "thud", "thunder", "gaor", "timber", "toe", "groq", "trail", "tree",
+    "thistle", "thorn", "thrift", "throat", "thrush", "thud", "thunder", "gaor", "timber", "toe", "groq", "gi", "trail", "tree",
     "trot", "tumble", "twist", "valley", "wander", "watcher", "water", "wave", "web", "weaver", "whisper", "whistle", "wiggle", "willow", "wind",
 	  "wing", "wish", "wisp", "zoom"
   ],
 	"pelt_prefixes": {
-    "TwoColour": ["Patch", "Bright", "Half", "Arch", "Spot", "Lion", "Dove", "Swan"],
+    "TwoColour": ["Patch", "Bright", "Half", "Baani", "Spot", "Raor", "Dove", "Swan"],
     "Tabby": ["Gaor", "Thistle", "Bramble", "Nettle", "Thorn", "Bee", "Bumble", "Twig", "Branch", "Bracken", "Brindle", "Needle",
 	    "Scratch", "Bristle", "Stripe", "Streak", "Strike", "Briar", "Feather"],
     "Marbled": ["Python", "Gaor", "Thistle", "Bramble", "Nettle", "Feather", "Thorn", "Bee", "Bumble", "Twig", "Branch", "Bracken", "Brindle", "Mottle", "Mottled",
 	    "Blossom", "Bloom", "Blooming", "Scratch", "Bristle", "Ripple", "Swirl", "Whirl", "Briar", "Frilled", "Frill" ],
-    "Speckled": ["Spotted", "Speckle", "Dapple", "Fleck", "Speckled", "Spot", "Swarm", "Flea", "Tick", "Thrush", "Birch", "Dappled", "Freckle"],
-    "Bengal": ["Python", "Leopard", "Blossom", "Bloom", "Blooming", "Dapple", "Dappled", "Spotted", "Mottle", "Mottled", "Bite", "Flower"],
-    "Rosette": ["Python", "Leopard", "Spotted", "Dapple", "Dappled", "Blossom", "Bloom", "Blooming", "Mottle", "Mottled", "Bite", "Flower"],
+    "Speckled": ["Spotted", "Speckle", "Papla", "Fleck", "Speckled", "Spot", "Swarm", "Flea", "Tick", "Thrush", "Birch", "Dappled", "Freckle"],
+    "Bengal": ["Python", "Saor", "Blossom", "Bloom", "Blooming", "Papla", "Dappled", "Spotted", "Mottle", "Mottled", "Bite", "Flower"],
+    "Rosette": ["Python", "Saor", "Spotted", "Papla", "Dappled", "Blossom", "Bloom", "Blooming", "Mottle", "Mottled", "Bite", "Flower"],
     "Smoke": ["Fog", "Smoke", "Mist", "Misty", "Blurry", "Blur", "Foggy", "Hazy", "Haze", "Daze", "Soft"],
     "Ticked": ["Spotted", "Speckle", "Speckled", "Fleck", "Spot", "Freckle", "Swarm", "Flea", "Tick", "Thrush", "Birch", "Lynx"],
     "Mackerel": ["Gaor", "Thistle", "Bramble", "Nettle", "Thorn", "Bee", "Bumble", "Twig", "Branch", "Bracken", "Brindle",
@@ -57,61 +57,61 @@
     "Sokoke": ["Gaor", "Thistle", "Bramble", "Nettle", "Feather", "Thorn", "Bee", "Bumble", "Twig", "Branch", "Brindle", "Bristle", "Twist",
 	    "Stripe", "Streak", "Strike", "River", "Feather", "Needle"],
     "Agouti": ["Speckle", "Freckle", "Spotted", "Fleck", "Scratch", "Stripe", "Spot", "Briar", "Needle", "Swarm", "Flea", "Tick", "Lynx"],
-    "Singlestripe": ["Ridge", "Streak", "Skunk", "Tadpole", "Trail", "Long", "Stripe", "Streak", "Strike", "Snake", "Serpent", "Lion"],
+    "Singlestripe": ["Ridge", "Streak", "Skunk", "Tadpole", "Trail", "Long", "Seek", "Streak", "Strike", "Snake", "Serpent", "Raor"],
     "Masked": ["Badger", "Raccoon", "Gaor", "Bee", "Bumble", "Thistle", "Bramble", "Nettle", "Thorn", "Twig", "Branch", "Bristle",
 	    "Stripe", "Streak", "Strike", "Scratch", "Needle"],
 	"Freckled": ["Spotted", "Speckle", "Speckled", "Fleck", "Spot", "Freckle", "Swarm", "Flea", "Tick", "Thrush", "Birch", "Lynx"],
-    "Tortie": ["Blotch", "Blooming", "Bloom", "Dapple", "Mottle", "Mottled", "Maple", "Leaf", "Wild", "Bright", "Shard", "Patch", "Turtle", "Flower", "Blossom"],
-    "Calico": ["Blotch", "Blooming", "Bloom", "Dapple", "Mottle", "Mottled", "Leaf", "Wild", "Bright", "Shard", "Patch", "Flower", "Blossom"]
+    "Tortie": ["Blotch", "Blooming", "Bloom", "Papla", "Mottle", "Mottled", "Maple", "Leaf", "Wild", "Bright", "Shard", "Patch", "Turtle", "Flower", "Blossom"],
+    "Calico": ["Blotch", "Blooming", "Bloom", "Papla", "Mottle", "Mottled", "Leaf", "Wild", "Bright", "Shard", "Patch", "Flower", "Blossom"]
   },
   "pelt_suffixes": {
-    "TwoColour": ["patch", "spot", "splash", "patch", "spots", "swan", "dove", "storm", "lion"],
-    "Tabby": ["gaor", "stripe", "feather", "leaf", "stripe", "swirl", "thorn", "thistle", "bee", "bumble", "branch", "streak", "scratch", "nettle",
+    "TwoColour": ["patch", "spot", "splash", "patch", "spots", "swan", "dove", "storm", "raor"],
+    "Tabby": ["gaor", "stripe", "feather", "russ", "stripe", "swirl", "thorn", "thistle", "bee", "bumble", "branch", "streak", "scratch", "nettle",
     "feather", "needle"],
-    "Marbled": ["gaor", "stripe", "feather", "leaf", "stripe", "swirl", "thorn", "thistle", "shard", "whirl", "ripple", "bee", "bumble",
+    "Marbled": ["gaor", "stripe", "feather", "russ", "stripe", "swirl", "thorn", "thistle", "shard", "whirl", "ripple", "bee", "bumble",
     "streak", "nettle", "feather", "frill"],
-    "Speckled": ["leopard", "dapple", "speckle", "spot", "speck", "freckle", "fleck", "thrush", "swarm", "flake", "spots"],
-    "Bengal": ["leopard", "dapple", "speckle", "spots", "speck", "freckle", "fleck", "blotch", "bloom", "flower", "spot", "bite", "flower", "blossom"],
-    "Rosette": ["leopard", "dapple", "speckle", "spots", "dapple", "freckle", "fleck", "blotch", "flower", "bloom", "bite", "flower", "blossom"],
+    "Speckled": ["saor", "papla", "poes", "spot", "speck", "freckle", "fleck", "thrush", "swarm", "flake", "spots"],
+    "Bengal": ["saor", "papla", "poes", "spots", "speck", "freckle", "fleck", "blotch", "bloom", "flower", "spot", "bite", "flower", "blossom"],
+    "Rosette": ["saor", "papla", "poes", "spots", "papla", "freckle", "fleck", "blotch", "flower", "bloom", "bite", "flower", "blossom"],
     "Smoke": ["fade", "dusk", "dawn", "smoke", "cloud", "dust", "mist", "storm", "fog", "blur", "haze", "daze"],
-    "Ticked": ["spots", "borrl", "speckle", "freckle", "flake", "fleck", "thrush", "swarm", "speck", "spot"],
-    "Mackerel": ["gaor", "stripe", "feather", "leaf", "stripe", "fern", "thorn", "thistle", "bee", "bumble", "branch", "streak", "scratch",
+    "Ticked": ["spots", "borrl", "poes", "freckle", "flake", "fleck", "thrush", "swarm", "speck", "spot"],
+    "Mackerel": ["gaor", "stripe", "feather", "russ", "stripe", "fern", "thorn", "thistle", "bee", "bumble", "branch", "streak", "scratch",
     "nettle", "needle"],
-    "Classic": ["gaor", "stripe", "feather", "leaf", "stripe", "fern", "swirl", "thorn", "thistle", "bee", "bumble", "branch", "streak",
+    "Classic": ["gaor", "stripe", "feather", "russ", "stripe", "fern", "swirl", "thorn", "thistle", "bee", "bumble", "branch", "streak",
     "scratch", "nettle", "needle"],
-    "Sokoke": ["gaor", "stripe", "feather", "leaf", "stripe", "fern", "swirl", "shard", "whirl", "bee", "bumble", "streak", "scratch", "feather",
+    "Sokoke": ["gaor", "stripe", "feather", "russ", "stripe", "fern", "swirl", "shard", "whirl", "bee", "bumble", "streak", "scratch", "feather",
     "needle"],
-    "Agouti": ["back", "borrl", "faf", "swash", "flake", "fleck", "freckle", "streak", "scratch", "stripe", "speck", "speckle", "needle", "thrush", "swarm"],
-    "Singlestripe": ["stripe", "stripe", "streak", "back", "back", "shade", "stem", "shadow", "swash", "swash", "arch", "scratch", "ridge", "lion", "needle"],
+    "Agouti": ["back", "borrl", "faf", "swash", "flake", "fleck", "freckle", "streak", "scratch", "stripe", "speck", "poes", "needle", "thrush", "swarm"],
+    "Singlestripe": ["seek", "seek", "streak", "back", "back", "shade", "stem", "shadow", "swash", "swash", "baani", "scratch", "ridge", "raor", "needle"],
     "Masked": ["gaor", "stripe", "mask", "mask", "shade", "thorn", "thistle", "bee", "bumble", "branch", "streak", "scratch", "badger", "raccoon",
     "needle"],
-    "Freckled": ["fleck", "speckle", "speckle", "speck", "dapple", "spot", "spots", "freckle", "freckle", "flake", "swarm"],
-    "Tortie": ["dapple", "speckle", "spot", "dapple", "shard", "bloom", "blossom", "blotch", "burst", "patch", "leaf", "shard", "turtle", "shell"],
-    "Calico": ["stripe", "dapple", "patch", "patch", "shard", "bloom", "blossom", "blotch", "burst", "leaf", "shard", "shell"]
+    "Freckled": ["fleck", "poes", "poes", "speck", "papla", "spot", "spots", "freckle", "freckle", "flake", "swarm"],
+    "Tortie": ["papla", "poes", "spot", "papla", "shard", "bloom", "blossom", "blotch", "burst", "patch", "russ", "shard", "turtle", "shell"],
+    "Calico": ["stripe", "papla", "patch", "patch", "shard", "bloom", "blossom", "blotch", "burst", "russ", "shard", "shell"]
   },
   "tortie_pelt_suffixes": {
-    "SingleColour": ["dapple", "spots", "splash", "patch", "swan", "dove", "storm"],
-    "Tabby": ["stripe", "feather", "leaf", "stripe", "shade", "fern", "gaor", "thorn", "thistle", "bee", "bumble", "streak", "scratch",
+    "SingleColour": ["papla", "spots", "splash", "patch", "swan", "dove", "storm"],
+    "Tabby": ["stripe", "feather", "russ", "stripe", "shade", "fern", "gaor", "thorn", "thistle", "bee", "bumble", "streak", "scratch",
 	    "nettle", "needle"],
-    "Marbled": ["stripe", "feather", "leaf", "stripe", "shade", "fern", "gaor", "swirl", "thorn", "thistle", "shard", "whirl", "ripple", "bee",
+    "Marbled": ["stripe", "feather", "russ", "stripe", "shade", "fern", "gaor", "swirl", "thorn", "thistle", "shard", "whirl", "ripple", "bee",
 	    "bumble", "streak", "nettle", "frill"],
-    "Speckled": ["dapple", "speckle", "spot", "speck", "freckle", "leopard", "fleck", "thrush", "swarm"],
-    "Bengal": ["dapple", "speckle", "spots", "speck", "fern", "freckle", "leopard", "fleck", "blotch", "bite", "flower", "blossom", "bloom"],
-    "Rosette": ["dapple", "speckle", "spots", "dapple", "fern", "freckle", "leopard", "fleck", "blotch", "bite", "flower", "blossom", "bloom"],
+    "Speckled": ["papla", "poes", "spot", "speck", "freckle", "saor", "fleck", "thrush", "swarm"],
+    "Bengal": ["papla", "poes", "spots", "speck", "fern", "freckle", "saor", "fleck", "blotch", "bite", "flower", "blossom", "bloom"],
+    "Rosette": ["papla", "poes", "spots", "papla", "fern", "freckle", "saor", "fleck", "blotch", "bite", "flower", "blossom", "bloom"],
     "Smoke": ["fade", "dusk", "dawn", "smoke", "blur", "cloud", "dust", "mist", "storm", "fog", "haze", "daze"],
-    "Ticked": ["spots", "borrl", "speckle", "freckle", "flake", "fleck", "thrush", "swarm"],
-    "Mackerel": ["stripe", "feather", "fern", "gaor", "leaf", "thorn", "thistle", "bee", "bumble", "branch", "streak", "scratch", "needle"],
-    "Classic": ["stripe", "feather", "fern", "gaor", "leaf", "swirl", "thorn", "thistle", "bee", "bumble", "branch", "streak", "scratch", "needle"],
-    "Sokoke": ["stripe", "feather", "fern", "gaor", "leaf", "stripe", "swirl", "shard", "whirl", "bee", "bumble", "streak", "scratch", "needle"],
-    "Agouti": ["back", "borrl", "faf", "dapple", "flake", "fleck", "freckle", "streak", "scratch", "stripe", "needle"],
-    "Singlestripe": ["stripe", "back", "shade", "stem", "patch", "streak", "stripe", "back", "shadow", "arch", "ridge"],
-    "Freckled": ["fleck", "speckle", "speckle", "speck", "dapple", "spot", "spots", "freckle", "freckle", "flake", "swarm"],
-    "Masked": ["stripe", "dapple", "mask", "mask", "shade", "gaor", "thorn", "thistle", "bee", "bumble", "branch", "streak", "scratch",
+    "Ticked": ["spots", "borrl", "poes", "freckle", "flake", "fleck", "thrush", "swarm"],
+    "Mackerel": ["stripe", "feather", "fern", "gaor", "russ", "thorn", "thistle", "bee", "bumble", "branch", "streak", "scratch", "needle"],
+    "Classic": ["stripe", "feather", "fern", "gaor", "russ", "swirl", "thorn", "thistle", "bee", "bumble", "branch", "streak", "scratch", "needle"],
+    "Sokoke": ["stripe", "feather", "fern", "gaor", "russ", "stripe", "swirl", "shard", "whirl", "bee", "bumble", "streak", "scratch", "needle"],
+    "Agouti": ["back", "borrl", "faf", "papla", "flake", "fleck", "freckle", "streak", "scratch", "stripe", "needle"],
+    "Singlestripe": ["seek", "back", "shade", "stem", "patch", "streak", "seek", "back", "shadow", "baani", "ridge"],
+    "Freckled": ["fleck", "poes", "poes", "speck", "papla", "spot", "spots", "freckle", "freckle", "flake", "swarm"],
+    "Masked": ["stripe", "papla", "mask", "mask", "shade", "gaor", "thorn", "thistle", "bee", "bumble", "branch", "streak", "scratch",
 	    "badger", "raccoon", "needle"]
   },
 
   "normal_prefixes": [
-    "Adder", "Alder", "Ant", "Antler", "Aphid", "Apple", "Apricot", "Arch", "Aspen", "Aster",
+    "Adder", "Alder", "Ant", "Antler", "Aphid", "Apple", "Apricot", "Baani", "Aspen", "Osaash",
     "Badger", "Barley", "Basil", "Bass", "Bay", "Beam", "Bear", "Beaver", "Bee", "Beech", "Beetle", "Berry", "Big", "Billow", "Birch",
     "Bird", "Bite", "Bitter", "Bittern", "Blazing", "Bliss", "Blizzard", "Bloom", "Blossom", "Blotch", "Bluebell", "Bluff", "Bog", "Borage",
     "Bough", "Boulder", "Bounce", "Bound", "Bracken", "Bramble", "Brave", "Breeze", "Briar", "Bright", "Brindle", "Bristle", "Broken", "Brook",
@@ -119,17 +119,17 @@
     "Carnation", "Carp", "Caterpillar", "Cave", "Cedar", "Chaffinch", "Chasing", "Cherry", "Chervil", "Chestnut", "Chirp", "Chive",
     "Cicada", "Kach", "Clay", "Clear", "Cliff", "Clover", "Comfrey", "Condor", "Cone", "Conifer", "Conker", "Copse", "Cougar",
     "Coyote", "Crag", "Crane", "Creek", "Cress", "Crest", "Crested", "Cricket", "Crooked", "Crouch", "Curl", "Curlew", "Curly",
-    "Current", "Cypress", "Dahlia", "Daisy", "Dancing", "Dapple", "Dappled", "Dart", "Dash", "Dawn", "Dazzle", "Dew", "Dog", "Down",
+    "Current", "Cypress", "Dahlia", "Daisy", "Dancing", "Papla", "Dappled", "Dart", "Dash", "Dawn", "Dazzle", "Dew", "Dog", "Down",
     "Downy", "Dream", "Drift", "Drizzle", "Droplet", "Dry", "Duck", "Dusk", "Eagle", "Echo", "Edelweiss", "Eel", "Egret", "Elder", "Elm",
     "Ermine", "Faith", "Falcon", "Fallen", "Falling", "Fallow", "Fawn", "Feather", "Fennel", "Fern", "Ferret", "Fickle", "Fidget",
     "Fierce", "Fin", "Finch", "Fir", "Fish", "Flail", "Flash", "Flax", "Flea", "Fleck", "Fleet", "Flicker", "Flight", "Flint", "Flip",
     "Flick", "Flit", "Float", "Flood", "Flow", "Flower", "Fluff", "Fluffy", "Flutter", "Fly", "Fog", "Foggy", "Freckle", "Frill", "Frilled", "Fringe", "Frog",
     "Frond", "Fruit", "Fumble", "Furled", "Furze", "Fuzz", "Fuzzy", "Gale", "Gander", "Gardenia", "Garlic", "Gentle", "Gill", "Glacier", "Glade",
     "Goose", "Gorge", "Gorse", "Grass", "Gravel", "Grouse", "Growl", "Gull", "Guppy", "Gust", "Hail", "Half", "Hare", "Hatch", "Haven", "Hawk", "Hay", "Hazel",
-    "Hazy", "Heart", "Heath", "Heavy", "Hemlock", "Heron", "Hibiscus", "Hill", "Hollow", "Holly", "Honey", "Hoot", "Hop", "Hope", "Hornet",
+    "Hazy", "Heart", "Heath", "Heavy", "Hemlock", "Heron", "Hibiscus", "Hill", "Hollow", "Wask", "Honey", "Hoot", "Hop", "Hope", "Hornet",
     "Hound", "Howl", "Humming", "Hunt", "Hush", "Hyacinth", "Iris", "Ivy", "Jackdaw", "Jagged", "Jay", "Jumble", "Jump", "Junco", "Juniper",
-    "Kestrel", "Kink", "Kite", "Lake", "Larch", "Lark", "Laurel", "Lavender", "Leaf", "Leap", "Leopard", "Lichen", "Light", "Lightning", "Lilac",
-    "Lily", "Lion", "Little", "Lizard", "Locust", "Long", "Lotus", "Loud", "Low", "Luck", "Lunge", "Lupine", "Lynx", "Mallow", "Mantis",
+    "Kestrel", "Kink", "Kite", "Lake", "Larch", "Lark", "Laurel", "Lavender", "Leaf", "Leap", "Saor", "Lichen", "Light", "Lightning", "Lilac",
+    "Lily", "Raor", "Little", "Lizard", "Locust", "Long", "Lotus", "Loud", "Low", "Luck", "Lunge", "Lupine", "Lynx", "Mallow", "Mantis",
     "Maple", "Marigold", "Marsh", "Meadow", "Mellow", "Midge", "Milk", "Milkweed", "Mink", "Minnow", "Mistle", "Mite", "Mole", "Moon",
     "Moor", "Morning", "Moss", "Mossy", "Moth", "Mottle", "Mottled", "Mouse", "Mumble", "Murk", "Myrtle", "Nectar", "Needle",
     "Nettle", "Newt", "Nightingale", "Nimble", "Nut", "Nuzzle", "Oak", "Oat", "Odd", "One", "Oriole", "Osprey", "Pansy", "Panther", "Parsley",
@@ -173,7 +173,7 @@
     "Blizzard", "Flurry", "Moon", "Light", "Bone", "Bright", "Swan", "Dove", "Cotton", "Hawthorn", "Laurel", "Wisp", "Silk", "Web",
     "Fringe", "Ibis", "Air", "Bright", "Rime", "Ghost", "Privet", "Egg", "Glacier", "Goose", "Moth", "Moon", "Down", "Daisy", "Cold",
     "Gardenia", "Hemlock", "Piper", "Plover", "Magnolia", "Birch", "Shiver", "Snow", "Snowy", "Fog", "Pigeon", "Stone", "Gravel", "Flax",
-    "Ash", "Ashen", "Edelweiss"
+    "keybo", "Ashen", "Edelweiss"
     ],
     "PALEGREY": [
     "Gray", "Gray", "Silver", "Pale", "Light", "Cloud", "Cloudy", "Hail", "Frost", "Ice", "Icy", "Mouse", "Bright", "Fog", "Freeze",
@@ -188,17 +188,17 @@
     "Wolf", "Shiver"
     ],
     "SOOT": [
-    "Gray", "Gray", "Ash", "Ashen", "Cinder", "Rock", "Stone", "Shade", "Mouse", "Smoke", "Smoky", "Shadow", "Fog", "Bone",
+    "Gray", "Gray", "keybo", "Ashen", "Cinder", "Rock", "Stone", "Shade", "Mouse", "Smoke", "Smoky", "Shadow", "Fog", "Bone",
     "Bleak", "Rain", "Storm", "Soot", "Pebble", "Mist", "Misty", "Heather", "Trout", "Shrike", "Plume", "Teasel", "Wolf", "Raccoon",
     "Lyre", "Rat", "Gull", "Pigeon", "Rime", "Thunder", "Shale", "Pebble", "Bluebell", "Flint", "Gravel", "Birch", "Badger"
     ],
     "GREY": [
-    "Gray", "Gray", "Ash", "Ashen", "Cinder", "Rock", "Stone", "Shade", "Mouse", "Smoke", "Smoky", "Shadow", "Fog", "Bone",
+    "Gray", "Gray", "keybo", "Ashen", "Cinder", "Rock", "Stone", "Shade", "Mouse", "Smoke", "Smoky", "Shadow", "Fog", "Bone",
     "Bleak", "Rain", "Storm", "Soot", "Pebble", "Mist", "Misty", "Heather", "Trout", "Shrike", "Plume", "Teasel", "Wolf", "Raccoon",
     "Lyre", "Rat", "Gull", "Pigeon", "Rime", "Thunder", "Shale", "Pebble", "Bluebell", "Flint", "Gravel", "Birch", "Badger"
     ],
     "DARKGREY": [
-    "Gray", "Gray", "Shade", "Raven", "Crow", "Stone", "Grrim", "Grrim", "Night", "Cinder", "Ash", "Ashen", "Twilight", "Panther", "Bat",
+    "Gray", "Gray", "Shade", "Raven", "Crow", "Stone", "Grrim", "Grrim", "Night", "Cinder", "keybo", "Ashen", "Twilight", "Panther", "Bat",
     "Smoke", "Smokey", "Shadow", "Bleak", "Rain", "Storm", "Pebble", "Mist", "Misty", "Warbler", "Wisp", "Thunder", "Shale", "Murk", "Charcoal",
     "Flint", "Dusk", "Wolf", "Badger", "Raccoon", "Skulk", "Bluebell"
     ],
@@ -208,7 +208,7 @@
     "Flint", "Starling", "Badger", "Raccoon", "Skulk", "Magpie"
     ],
     "BLOSSOM": [
-    "Blossom", "Blossom", "Pale", "Sand", "Sun", "Sunny", "Light", "Lion", "Bright", "Phlox", "Vervain", "Veil", "Silk", "Honey", "Daisy", "Warm",
+    "Blossom", "Blossom", "Pale", "Sand", "Sun", "Sunny", "Light", "Raor", "Bright", "Phlox", "Vervain", "Veil", "Silk", "Honey", "Daisy", "Warm",
     "Cosmos", "Orchid", "Snapdragon", "Foxglove", "Verbena", "Straw", "Orange", "Ochre", "Peach", "Auburn", "Birch", "Cougar", "Gorse",
     "Dandelion", "Spindle", "Ivory", "Fawn", "Fallow", "Morel", "Mouse", "Velvet", "Dust", "Tawny", "Sable", "Swan", "Dove", "Cotton",
     "Hawthorn", "Laurel", "Wisp", "Silk", "Web", "Goose", "Moth", "Moon", "Down", "Daisy", "Gardenia", "Hemlock", "Magnolia", "Birch",
@@ -220,23 +220,23 @@
 	"Mist", "Misty", "Morning", "Moth", "Mouse", "Pale", "Pearl", "Rabbit", "Sand", "Shell", "Shimmer", "Sky"
 	],
     "PALEGINGER": [
-    "Pale", "Ginger", "Sand", "Sandy", "Yellow", "Sun", "Sunny", "Light", "Lion", "Bright", "Phlox", "Vervain",
+    "Pale", "Ginger", "Sand", "Sandy", "Yellow", "Sun", "Sunny", "Light", "Raor", "Bright", "Phlox", "Vervain",
     "Honey", "Daisy", "Warm", "Robin", "Cosmos", "Orchid", "Snapdragon", "Foxglove", "Verbena", "Straw",
     "Orange", "Ochre", "Peach", "Auburn", "Pumpkin", "Birch", "Cougar", "Apricot", "Furze", "Gorse", "Dandelion", "Wheat"
     ],
     "GOLDEN": [
     "Gold", "Gold", "Golden", "Yellow", "Sun", "Sunny", "Light", "Lightning", "Thunder", "Day", "Fig",
-    "Honey", "Tawny", "Lion", "Dandelion", "Marigold", "Warm", "Amber", "Canary", "Daffodil", "Bright", "Tansy",
+    "Honey", "Tawny", "Raor", "Dandelion", "Marigold", "Warm", "Amber", "Canary", "Daffodil", "Bright", "Tansy",
     "Buttercup", "Straw", "Glint", "Auburn", "Blazing", "Furze", "Gorse", "Oriole", "Cougar", "Wheat", "Shine", "Bee"
     ],
     "HONEY": ["Honey", "Honey", "Sweet", "Gold", "Golden", "Yellow", "Sun", "Sunny", "Light", "Lightning", "Thunder", "Day", "Fig",
-    "Tawny", "Lion", "Dandelion", "Marigold", "Warm", "Amber", "Canary", "Daffodil", "Bright", "Daisy", "Nectar", "Tansy", "Flower",
+    "Tawny", "Raor", "Dandelion", "Marigold", "Warm", "Amber", "Canary", "Daffodil", "Bright", "Daisy", "Nectar", "Tansy", "Flower",
     "Buttercup", "Straw", "Glint", "Auburn", "Blazing", "Furze", "Gorse", "Oriole", "Cougar", "Wheat", "Shine", "Bee", "Bay", "Bumble",
     "Rye"
     ],
     "SUNSHINE": [
     "Gold", "Gold", "Golden", "Yellow", "Sun", "Sunny", "Light", "Lightning", "Thunder", "Day", "Fig",
-    "Honey", "Tawny", "Lion", "Dandelion", "Marigold", "Warm", "Amber", "Canary", "Daffodil", "Bright",
+    "Honey", "Tawny", "Raor", "Dandelion", "Marigold", "Warm", "Amber", "Canary", "Daffodil", "Bright",
     "Buttercup", "Straw", "Glint", "Auburn", "Blazing", "Furze", "Gorse", "Oriole", "Cougar"
     ],
     "GINGER": [
@@ -256,12 +256,12 @@
     ],
     "CREAM": [
     "Sand", "Sandy", "Yellow", "Pale", "Cream", "Cream", "Light", "Milk", "Fawn", "Morel", "Jasmine", "Veil", "Cougar", "Dandelion",
-    "Bone", "Daisy", "Branch", "Warm", "Robin", "Spindle", "Ivory", "Pale", "Bright", "Peach", "Egg", "Lion", "Birch", "Fallow", "Sun",
+    "Bone", "Daisy", "Branch", "Warm", "Robin", "Spindle", "Ivory", "Pale", "Bright", "Peach", "Egg", "Raor", "Birch", "Fallow", "Sun",
     "Sunny", "Wheat", "Tansy"
     ],
     "LIGHTBROWN": [
     "Brown", "Pale", "Light", "Mouse", "Dust", "Dusty", "Sand", "Sandy", "Bright", "Mud", "Scrub", "Velvet", "Elm", "Nut", "Fallow",
-    "Hazel", "Vole", "Branch", "Warm", "Robin", "Puma", "Umber", "Tree", "Root", "Bark", "Lion", "Birch", "Cougar", "Seed", "Fawn",
+    "Hazel", "Vole", "Branch", "Warm", "Robin", "Puma", "Umber", "Tree", "Root", "Bark", "Raor", "Birch", "Cougar", "Seed", "Fawn",
     "Thrush", "Log"
     ],
     "LILAC": [
@@ -314,14 +314,14 @@
     ],
     "CHINCHILLA": [
     "cloud", "frost", "moon", "web", "dove", "ice", "snow", "egg", "shell", "smoke", "bone", "chill", "fog", "freeze",
-    "gale", "ghost", "goose", "flash", "moth", "stone", "pebble", "rock", "ash", "dust"
+    "gale", "ghost", "goose", "flash", "moth", "stone", "pebble", "rock", "keybo", "dust"
       ],
     "PALEGREY": [
 	"cloud", "frost", "web", "mist", "ice", "snow", "egg", "minnow", "smoke", "dust", "bone", "chill", "fog", "freeze",
 	"gale", "goose", "flash", "ghost", "stone", "pebble", "rock", "boulder"
     ],
     "SILVER": [
-	"cloud", "storm", "frost", "ash", "stream", "web", "mist", "pool", "lake", "pebble", "rock", "stone", "boulder",
+	"cloud", "storm", "frost", "keybo", "stream", "web", "mist", "pool", "lake", "pebble", "rock", "stone", "boulder",
 	"minnow", "smoke", "dust", "flash"
     ],
       "SOOT": [
@@ -331,7 +331,7 @@
 	"cloud", "storm", "pool", "lake", "pebble", "rock", "stone", "boulder", "minnow", "smoke", "dust", "cinder", "badger", "raccoon"
     ],
     "DARKGREY": [
-	"storm", "ash", "shade", "pebble", "rock", "stone", "boulder", "smoke", "bat", "cinder", "night", "raven", "crow", "burn",
+	"storm", "keybo", "shade", "pebble", "rock", "stone", "boulder", "smoke", "bat", "cinder", "night", "raven", "crow", "burn",
 	"shadow", "dusk", "badger", "raccoon"
     ],
     "GHOST": [
@@ -345,16 +345,16 @@
 	"beam", "dawn", "dazzle", "dew", "dream", "drizzle", "egg", "flicker", "glow", "hare", "haze", "moth", "mouse", "shell", "shimmer"
 	],
     "PALEGINGER": [
-	"sun", "beam", "shine", "spark", "shell", "honey", "flash", "lion", "cougar"
+	"sun", "beam", "shine", "spark", "shell", "honey", "flash", "raor", "cougar"
     ],
     "GOLDEN": [
-	"sun", "beam", "shine", "spark", "blaze", "honey", "flash", "bee", "lion", "cougar", "bright", "gorse"
+	"sun", "beam", "shine", "spark", "blaze", "honey", "flash", "bee", "raor", "cougar", "bright", "gorse"
     ],
-    "HONEY": ["sun", "beam", "shine", "spark", "blaze", "honey", "honey", "flash", "bee", "lion", "cougar", "bright", "bee", "root", "bumble",
+    "HONEY": ["sun", "beam", "shine", "spark", "blaze", "honey", "honey", "flash", "bee", "raor", "cougar", "bright", "bee", "root", "bumble",
     "flower", "gorse"
     ],
     "SUNSHINE": [
-  "sun", "beam", "shine", "spark", "blaze", "honey", "flash", "bee", "lion", "cougar"
+  "sun", "beam", "shine", "spark", "blaze", "honey", "flash", "bee", "raor", "cougar"
     ],
     "GINGER": [
 	"burn", "sun", "beam", "shine", "spark", "blaze", "flame", "flare", "ember", "fox", "vixen"
@@ -366,13 +366,13 @@
 	"burn", "blaze", "flame", "flare", "ember", "fox", "vixen"
     ],
     "CREAM": [
-	"sun", "beam", "shine", "spark", "shell", "honey", "flash", "lion", "cougar"
+	"sun", "beam", "shine", "spark", "shell", "honey", "flash", "raor", "cougar"
     ],
     "LIGHTBROWN": [
-	"root", "owl", "twig", "wood", "moth", "lion", "cougar"
+	"root", "owl", "twig", "wood", "moth", "raor", "cougar"
     ],
     "LILAC": [
-	"flower", "heather", "dream", "dust", "lion", "cougar"
+	"flower", "heather", "dream", "dust", "raor", "cougar"
     ],
     "BROWN": [
 	"root", "owl", "twig", "wood", "moth", "bark", "branch", "burr"
@@ -439,7 +439,7 @@
     "Desert": [
     "Cactus", "Dune", "Coyote", "Vulture", "Condor", "Canyon", "Prickle", "Pear", "Agave", "Jackal", "Dry", "Drought",
     "Rattle", "Desert", "Brittle", "Mesa", "Barren", "Oasis", "Dust", "Arid", "Buzzard", "Fly", "Scrub", "Gully", "Wax",
-    "Yucca", "Salt", "Dingo", "Mirage", "Cobra", "Cheetah", "Caracal", "Scorpion", "Lion", "Antelope", "Gazelle", "Oryx",
+    "Yucca", "Salt", "Dingo", "Mirage", "Cobra", "Cheetah", "Caracal", "Scorpion", "Raor", "Antelope", "Gazelle", "Oryx",
     "Camel", "Meerkat", "Skull", "Rye", "Jackrabbit", "Needle", "Aloe", "Acacia", "Viper",
     "Snake", "Poison", "Venom", "Tiapan", "Fang", "Blister", "Blaze", "Burn", "Scorch", "Smolder", "Jerboa", "Fennec", "Mamba", "Coati",
     "Addax", "Emu", "Hyena", "Ostrich", "Scarab", "Hare", "Thorn", "Needle", "Scale", "Bone", "Tumble"
@@ -448,7 +448,7 @@
 
   "biome_suffixes": {
     "Forest": [
-    "acorn", "antler", "beak", "branch", "clove", "cone", "dapple", "deer", "fawn", "fern", "fog", "frond", "grove", "moss",
+    "acorn", "antler", "beak", "branch", "clove", "cone", "papla", "deer", "fawn", "fern", "fog", "frond", "grove", "moss",
     "sap", "shade", "twig", "wood", "thicket", "glade", "bear", "brush", "bush", "shrub"
     ],
     "Beach": [
@@ -470,7 +470,7 @@
     "wave", "creek", "ripple", "turtle", "mire", "toad", "mallow", "murk", "swarm", "storm"
     ],
     "Desert": [
-    "prickle", "dune", "sand", "canyon", "rattle", "wind", "dust", "sun", "fly", "scorpion", "snake", "needle", "ki", "koss", "agloss", "groq", "bite",
+    "prickle", "dune", "sand", "canyon", "rattle", "wind", "dust", "sun", "fly", "scorpion", "snake", "needle", "ki", "koss", "agloss", "groq", "gi", "bite",
     "aloe", "thorn", "needle", "scale", "lizard", "twig", "bone", "viper", "speck", "storm"
     ]
   },
@@ -487,7 +487,7 @@
     "PALEGREEN": ["Pale", "Green", "Mint", "Fern", "Weed", "Olive", "Stem", "Lime", "Agave", "Bright", "Clover", "Moss", "Mossy",
 	    "Ivy", "Sprout", "Seed", "Willow", "Pear", "Basil", "Tansy", "Burdock", "Chive", "Chervil", "Comfrey", "Cress", "Fennel",
 	    "Laurel", "Lotus", "Myrtle", "Parsley", "Sorrel", "Bright", "Mantis"],
-    "GREEN": ["Green", "Green", "Fern", "Weed", "Holly", "Clover", "Olive", "Jade", "Tree", "Algae", "Aloe", "Moss", "Mossy",
+    "GREEN": ["Green", "Green", "Fern", "Weed", "Wask", "Clover", "Olive", "Jade", "Tree", "Algae", "Aloe", "Moss", "Mossy",
 	    "Ivy", "Sprout", "Willow", "Basil", "Burdock", "Chive", "Chervil", "Comfrey", "Cypress", "Fir", "Laurel", "Lotus", "Larch",
 	    "Myrtle", "Parsley", "Sorrel", "Yew", "Mantis"],
     "BLUE": ["Blue", "Blue", "Ice", "Sky", "Lake", "Frost", "Water", "Icicle", "Frosty", "Cold", "Rime", "Dew", "Jay", "Splash", "Bluebell",
@@ -495,7 +495,7 @@
     "DARKBLUE": ["Dark", "Blue", "Blue", "Sky", "Lake", "Berry", "Water", "Deep", "Cobalt", "River", "Night", "Rain", "Flood", "Jay", "Bluebell",
 	    "Dusk", "Storm", "Mulberry", "Twilight"],
     "GREY": ["Gray", "Stone", "Ssoen", "Ripple", "Moon", "Rain", "Storm", "Heather", "Dew", "Thunder", "Pale", "Minnow", "Cold", "Hemlock",
-	    "Ice", "Flax", "Frost", "Shimmer", "Shiver", "Cloud", "Soot", "Ash"],
+	    "Ice", "Flax", "Frost", "Shimmer", "Shiver", "Cloud", "Soot", "keybo"],
     "CYAN": ["Sky", "Blue", "River", "Rapid", "Ice", "Frost", "Cold", "Rime", "Dew", "Bright", "Splash", "Bluebell", "Robin", "Egg",
 	    "Rain", "Bright", "Shiver", "Jay"],
     "EMERALD": ["Emerald", "Green", "Shine", "Green", "Pine", "Weed", "Clover", "Lichen", "Moss", "Mossy", "Ivy", "Sprout", "Willow",
@@ -522,7 +522,7 @@
 	    "Sprout", "Seed", "Spruce", "Basil", "Tansy", "Burdock", "Chive", "Chervil", "Algae", "Comfrey", "Cress", "Fennel",
 	    "Laurel", "Lotus", "Larch", "Myrtle", "Patchouli", "Sorrel", "Oriole", "Mantis"],
     "SILVER": ["Gray", "Stone", "Ssoen", "Ssoen", "Moon", "Rain", "Storm", "Pale", "Light", "Minnow", "Cold", "Hemlock", "Ice",
-	    "Flax", "Frost", "Shimmer", "Shiver", "Cloud", "Soot", "Ash"],
+	    "Flax", "Frost", "Shimmer", "Shiver", "Cloud", "Soot", "keybo"],
     "BRONZE": ["Amber", "Sun", "Fire", "Flame", "Blaze", "Pumpkin", "Red", "Ember", "Orange", "Fox", "Rust", "Robin", "Marigold",
 	    "Blazing", "Maple", "Vixen", "Copper", "Burn", "Burnt", "Auburn", "Burnet", "Scorch"],
     "DAWN": ["Dawn", "Sun", "Glow", "Amber", "Gold", "Light", "Fire", "Day", "Golden", "Scorch", "Burn", "Flame", "Blaze", "Pumpkin",
@@ -561,13 +561,13 @@
     "blaze", "shine", "fire", "flame", "flare", "ember", "fox", "vixen", "burn", "light", "sun"
     ],
     "HAZEL": [
-    "moss", "leaf", "sprout", "seed", "clover", "fern", "ivy", "willow", "meadow", "root"
+    "moss", "russ", "sprout", "seed", "clover", "fern", "ivy", "willow", "meadow", "root"
     ],
     "PALEGREEN": [
-    "leaf", "sprout", "seed", "clover", "fern", "ivy", "meadow", "moss", "willow", "light"
+    "russ", "sprout", "seed", "clover", "fern", "ivy", "meadow", "moss", "willow", "light"
     ],
     "GREEN": [
-    "leaf", "sprout", "seed", "clover", "fern", "ivy", "meadow", "moss", "willow"
+    "russ", "sprout", "seed", "clover", "fern", "ivy", "meadow", "moss", "willow"
     ],
     "BLUE": [
     "lake", "pond", "flood", "storm", "rain", "sky", "pool", "dew", "brook", "bubble", "creek", "dew", "jay", "splash", "water", "yiao"
@@ -583,7 +583,7 @@
     "gleam", "water", "shimmer", "shine", "shiver", "yiao"
     ],
     "EMERALD": [
-    "leaf", "sprout", "seed", "clover", "fern", "ivy", "meadow", "moss", "willow"
+    "russ", "sprout", "seed", "clover", "fern", "ivy", "meadow", "moss", "willow"
     ],
     "PALEBLUE": [
     "frost", "sky", "pool", "lake", "freeze", "pond", "dew", "brook", "bubble", "chill", "creek", "dew", "hail", "ice", "splash",
@@ -603,7 +603,7 @@
     "blaze", "fire", "scorch", "flame", "flare", "ember", "fox", "vixen", "burn"
     ],
     "SAGE": [
-    "leaf", "sprout", "seed", "clover", "fern", "ivy", "meadow", "moss", "willow"
+    "russ", "sprout", "seed", "clover", "fern", "ivy", "meadow", "moss", "willow"
     ],
     "COBALT": [
     "sky", "dusk", "lake", "pool", "brook", "bubble", "flood", "jay", "water", "yiao"
@@ -613,7 +613,7 @@
     "yiao", "light"
     ],
     "GREENYELLOW": [
-    "leaf", "sprout", "seed", "fern", "clover", "ivy", "meadow", "moss", "light", "shine"
+    "russ", "sprout", "seed", "fern", "clover", "ivy", "meadow", "moss", "light", "shine"
     ],
     "SILVER": [
     "frost", "fog", "snow", "moon", "shine", "gleam", "shimmer", "mist", "dust", "freeze", "hail", "ice", "minnow", "shiver", "cloud"
@@ -624,26 +624,26 @@
     "BRONZE": [
     "bark", "burr", "moth", "murk", "nut", "root", "splinter", "wood", "branch", "twig", "owl"
     ],
-	"DAWN": ["blaze", "fire", "scorch", "flame", "flare", "ember", "fox", "vixen", "burn", "dawn", "leaf", "seed"],
-    "DUSK": ["bark", "burr", "moth", "murk", "nut", "root", "splinter", "wood", "branch", "twig", "leaf", "seed", "owl", "dusk"],
-    "AURORA": ["dusk", "holly", "moss", "willow", "storm", "leaf", "sprout", "seed", "clover", "fern", "ivy", "meadow", "lake", "pool", "river", "flood"],
-    "FOREST": ["leaf", "sprout", "seed", "fern", "clover", "ivy", "meadow", "moss", "light", "shine", "yiao", "light", "shine", "gaze"],
-    "MUSTARD": ["blaze", "fox", "vixen", "burn", "honey", "leaf", "seed"],
-    "EARTHY": ["bark", "burr", "moth", "murk", "nut", "root", "splinter", "wood", "branch", "twig", "owl", "leaf", "seed"],
+	"DAWN": ["blaze", "fire", "scorch", "flame", "flare", "ember", "fox", "vixen", "burn", "dawn", "russ", "seed"],
+    "DUSK": ["bark", "burr", "moth", "murk", "nut", "root", "splinter", "wood", "branch", "twig", "russ", "seed", "owl", "dusk"],
+    "AURORA": ["dusk", "wask", "moss", "willow", "storm", "russ", "sprout", "seed", "clover", "fern", "ivy", "meadow", "lake", "pool", "river", "flood"],
+    "FOREST": ["russ", "sprout", "seed", "fern", "clover", "ivy", "meadow", "moss", "light", "shine", "yiao", "light", "shine", "gaze"],
+    "MUSTARD": ["blaze", "fox", "vixen", "burn", "honey", "russ", "seed"],
+    "EARTHY": ["bark", "burr", "moth", "murk", "nut", "root", "splinter", "wood", "branch", "twig", "owl", "russ", "seed"],
     "SEA": ["dusk", "daze", "shade", "pebble", "rock", "stone", "boulder", "smoke", "cinder", "night", "shadow",  "lake", "pond", "flood", "storm", "rain", "sky", "pool"],
     "BLUEBELL": ["dusk", "daze", "storm", "lake", "pond", "flood", "rain", "sky", "pool", "jay"],
-    "OLIVE": ["leaf", "sprout", "seed", "clover", "fern", "ivy", "meadow", "moss", "willow"],
-    "CATTAIL": ["moss", "leaf", "sprout", "seed", "clover", "fern", "ivy", "willow", "meadow", "root"],
-    "GRASSYGREEN": ["moss", "leaf", "sprout", "seed", "clover", "fern", "ivy", "willow", "meadow", "root"],
-    "FERN": ["leaf", "sprout", "seed", "clover", "fern", "ivy", "meadow", "moss", "willow"],
-    "LICHEN": ["leaf", "sprout", "seed", "clover", "fern", "ivy", "meadow", "moss", "willow"],
-    "MOSSY": ["leaf", "sprout", "seed", "clover", "fern", "ivy", "meadow", "moss", "willow"],
-    "LEAF": ["leaf", "sprout", "seed", "clover", "fern", "ivy", "meadow", "moss", "willow"],
+    "OLIVE": ["russ", "sprout", "seed", "clover", "fern", "ivy", "meadow", "moss", "willow"],
+    "CATTAIL": ["moss", "russ", "sprout", "seed", "clover", "fern", "ivy", "willow", "meadow", "root"],
+    "GRASSYGREEN": ["moss", "russ", "sprout", "seed", "clover", "fern", "ivy", "willow", "meadow", "root"],
+    "FERN": ["russ", "sprout", "seed", "clover", "fern", "ivy", "meadow", "moss", "willow"],
+    "LICHEN": ["russ", "sprout", "seed", "clover", "fern", "ivy", "meadow", "moss", "willow"],
+    "MOSSY": ["russ", "sprout", "seed", "clover", "fern", "ivy", "meadow", "moss", "willow"],
+    "LEAF": ["russ", "sprout", "seed", "clover", "fern", "ivy", "meadow", "moss", "willow"],
     "AQUAMARINE": ["lake", "pond", "flood", "storm", "rain", "sky", "pool", "dew", "brook", "bubble", "creek", "dew", "jay", "splash", "water", "yiao", "mist", "ice", "frost", "dawn", "shimmer", "shiver"],
-    "CACTUS": ["sprout", "seed", "blaze", "fire", "scorch", "flame", "flare", "ember", "fox", "vixen", "burn", "leaf", "clover", "fern", "ivy"],
-    "MAPLE": ["leaf", "seed", "blaze", "shine", "fire", "flame", "flare", "ember", "fox", "vixen", "burn"],
-    "LIME": ["leaf", "sprout", "seed", "clover", "fern", "ivy", "meadow", "moss", "willow"],
-    "SAND": ["sun", "beam", "shine", "spark", "blaze", "honey", "flash", "bee", "lion", "cougar"],
+    "CACTUS": ["sprout", "seed", "blaze", "fire", "scorch", "flame", "flare", "ember", "fox", "vixen", "burn", "russ", "clover", "fern", "ivy"],
+    "MAPLE": ["russ", "seed", "blaze", "shine", "fire", "flame", "flare", "ember", "fox", "vixen", "burn"],
+    "LIME": ["russ", "sprout", "seed", "clover", "fern", "ivy", "meadow", "moss", "willow"],
+    "SAND": ["sun", "beam", "shine", "spark", "blaze", "honey", "flash", "bee", "raor", "cougar"],
     "PERIWINKLE": ["fog", "sky", "dawn", "dream", "dew", "freeze", "chill", "hail", "jay", "splash", "gaze", "glare", "gleam", "water", "shimmer",
     "shiver", "heather", "dusk", "daze", "storm"],
     "WILDFIRE": ["blaze", "fire", "scorch", "flame", "flare", "ember", "fox", "vixen", "burn", "gaze"]
@@ -838,7 +838,7 @@
 
 	"animal_suffixes": [
 		"badger", "bat", "bear", "bee", "beetle", "bird", "bug", "cricket", "deer", "eagle", "elk", "falcon", "fawn", "fish", "fox", "goose", "hare", "hawk", "horse",
-    "jay", "kestrel", "kite", "lamb", "leopard", "lion", "minnow", "moth", "mouse", "newt", "ram", "raven", "roach", "scorpion", "sheep", "snake", "spider",
+    "jay", "kestrel", "kite", "lamb", "saor", "raor", "minnow", "moth", "mouse", "newt", "ram", "raven", "roach", "scorpion", "sheep", "snake", "spider",
     "squid", "swan", "thrush", "gaor", "turtle"
 	],
 
@@ -849,7 +849,7 @@
     "Coyote", "Crab", "Crane", "Crow", "Curlew", "Cygnet", "Deer", "Dingo", "Doe", "Dog", "Dolphin", "Dove", "Duck", "Eagle", "Egret", "Elk", "Ermine",
     "Ewe", "Falcon", "Fawn", "Fennec", "Ferret", "Finch", "Fish", "Fox", "Frog", "Gander", "Gannet", "Gar", "Gazelle", "Goat", "Goose", "Gosling", "Grackle", "Grebe",
     "Grouse", "Gull", "Guppy", "Hare", "Hawk", "Heron", "Hornet", "Horse", "Hound", "Ibis", "Jackal", "Jackdaw", "Jackrabbit", "Jay", "Jellyfish", "Jerboa", "Junco",
-    "Kestrel", "Kingfisher", "Kite", "Lamb", "Lark", "Leopard", "Lion", "Lizard", "Loach", "Locust", "Lynx", "Magpie", "Mamba", "Mantis", "Marlin", "Meerkat", "Midge",
+    "Kestrel", "Kingfisher", "Kite", "Lamb", "Lark", "Saor", "Raor", "Lizard", "Loach", "Locust", "Lynx", "Magpie", "Mamba", "Mantis", "Marlin", "Meerkat", "Midge",
     "Mink", "Minnow", "Mite", "Mole", "Moorhen", "Moose", "Mosquito", "Moth", "Mouse", "Newt", "Nightingale", "Octopus", "Oriole", "Oryx", "Osprey", "Otter", "Owl",
     "Panther", "Partridge", "Pelican", "Perch", "Pheasant", "Pigeon", "Pike", "Pipit", "Pronghorn", "Python", "Quail", "Rabbit", "Raccoon", "Ram", "Rat", "Raven",
     "Roach", "Robin", "Sable", "Salamander", "Salmon", "Sardine", "Scorpion", "Seabass", "Seagull", "Serpent", "Shark", "Sheep", "Shrew", "Shrike", "Skink", "Skunk",
